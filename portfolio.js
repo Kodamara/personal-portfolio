@@ -1,7 +1,6 @@
 const root = document.documentElement;
 const themeButton = document.querySelector('.theme-toggle');
 const contours = document.querySelector('.contours');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 function drawContours() {
     const context = contours.getContext('2d');
@@ -69,60 +68,12 @@ themeButton.addEventListener('click', () => {
 
 const pages = Array.from(document.querySelectorAll('[data-view]'));
 const navLinks = Array.from(document.querySelectorAll('[data-route]'));
-const track = document.querySelector('.project-track');
-const slides = Array.from(track.querySelectorAll('.project-card'));
-const controls = document.querySelector('.slider-controls');
-const status = controls.querySelector('.slider-status');
 let currentRoute = null;
-let currentSlide = 0;
-let scrollSettle = 0;
-
-function showSlide(index) {
-    currentSlide = index;
-    for (const [slideIndex, slide] of slides.entries()) {
-        slide.toggleAttribute('data-off-center', slideIndex !== index);
-    }
-    status.textContent = `Project ${index + 1} of ${slides.length}`;
-}
-
-function centerSlide(index, smooth) {
-    const slide = slides[index];
-    const trackRect = track.getBoundingClientRect();
-    const slideRect = slide.getBoundingClientRect();
-    const distance = slideRect.left + slideRect.width / 2 - (trackRect.left + trackRect.width / 2);
-    const behavior = smooth && !reducedMotion.matches ? 'smooth' : 'instant';
-    track.scrollTo({ left: track.scrollLeft + distance, behavior });
-    showSlide(index);
-}
-
-function updateFromScroll() {
-    clearTimeout(scrollSettle);
-    scrollSettle = setTimeout(() => {
-        if (currentRoute !== 'work') return;
-        const center = track.getBoundingClientRect().left + track.clientWidth / 2;
-        const distances = slides.map(slide => {
-            const rect = slide.getBoundingClientRect();
-            return Math.abs(rect.left + rect.width / 2 - center);
-        });
-        const index = distances.indexOf(Math.min(...distances));
-        if (index !== currentSlide) showSlide(index);
-    }, 120);
-}
-
-track.addEventListener('scroll', updateFromScroll, { passive: true });
-controls.querySelector('.slider-prev').addEventListener('click', () => {
-    centerSlide((currentSlide - 1 + slides.length) % slides.length, true);
-});
-controls.querySelector('.slider-next').addEventListener('click', () => {
-    centerSlide((currentSlide + 1) % slides.length, true);
-});
-controls.hidden = false;
 
 function applyRoute(focusHeading) {
     const anchor = location.hash.slice(1);
     if (anchor === 'main' && currentRoute) return;
-    const targetSlide = slides.findIndex(slide => slide.id === anchor);
-    const route = targetSlide >= 0 ? 'work' : pages.find(page => page.id === anchor)?.id || 'top';
+    const route = document.getElementById(anchor)?.closest('[data-view]')?.id || 'top';
 
     for (const page of pages) {
         page.hidden = page.id !== route;
@@ -135,9 +86,6 @@ function applyRoute(focusHeading) {
     const previousRoute = currentRoute;
     currentRoute = route;
     window.scrollTo(0, 0);
-    if (route === 'work') {
-        centerSlide(Math.max(targetSlide, 0), false);
-    }
     if (focusHeading && route !== previousRoute) {
         const heading = document.getElementById(route).querySelector('.page-heading :is(h1, h2)');
         heading.tabIndex = -1;

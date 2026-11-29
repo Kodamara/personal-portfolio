@@ -22,7 +22,8 @@
         <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="m8 13-2 7 6-2 6 2-2-7m-5-4 1 1 2-2"/></symbol>
         <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18m-11 0v2h4v-2"/></symbol>
         <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2m-8 3h2"/></symbol>
-        <symbol id="i-inbox" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a8 8 0 0 1-8 8H9l-5 2 1.5-5A8 8 0 1 1 21 11Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></symbol>
     </svg>
 
     <a class="skip-link" href="#main">Skip to content</a>
@@ -56,7 +57,7 @@
                     <h1 id="home-title">Web development<br class="hero-break"> &amp; automation.</h1>
                     <p>I build websites and automate workflows, with hands-on experience in software QA and technical support.</p>
                 </div>
-                <a class="button-link" href="#work">Browse projects</a>
+                <a class="button-link" href="#work">View project</a>
             </header>
 
             <section class="tools-bar" aria-labelledby="tools-heading">
@@ -66,7 +67,7 @@
                     <li><span class="tool-mark tool-drupal" aria-hidden="true">D</span><span>Drupal</span></li>
                     <li><span class="tool-mark tool-wordpress" aria-hidden="true">W</span><span>WordPress</span></li>
                     <li><span class="tool-mark tool-cpanel" aria-hidden="true">cP</span><span>cPanel</span></li>
-                    <li><span class="tool-mark tool-search" aria-hidden="true">G</span><span>Search Console</span></li>
+                    <li><span class="tool-mark tool-code" aria-hidden="true"><svg class="icon"><use href="#i-code"></use></svg></span><span>Visual Studio Code</span></li>
                 </ul>
             </section>
 
@@ -75,28 +76,21 @@
                 <a class="tile tile-projects" href="#work">
                     <div class="tile-copy">
                         <h2><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-work"></use></svg></span>Projects</h2>
-                        <p>A clinic website and an AI-assisted inbox workflow.</p>
+                        <p>Baradilink Dental Clinic Website &amp; AI Chatbot</p>
                     </div>
-                    <div class="preview-stack" aria-hidden="true">
-                        <div class="preview preview-clinic"><svg class="icon"><use href="#i-calendar"></use></svg><span>Clinic website</span></div>
-                        <div class="preview preview-inbox"><svg class="icon"><use href="#i-inbox"></use></svg><span>Inbox workflow</span></div>
-                    </div>
+                    <ul class="project-features" aria-label="Project features">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Scheduling</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Live chat</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-flow"></use></svg>AI chatbot</li>
+                    </ul>
                 </a>
 
                 <a class="tile tile-about" href="#background">
                     <div class="tile-copy">
                         <h2><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-about"></use></svg></span>About</h2>
-                        <p>IT education and hands-on technical experience.</p>
+                        <p>Diploma in Information Technology</p>
                     </div>
-                    <div class="about-mark" aria-hidden="true"><span>MB</span></div>
-                </a>
-
-                <a class="tile tile-automation" href="#automation">
-                    <div class="tile-copy">
-                        <h2><span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-flow"></use></svg></span>Automation</h2>
-                        <p>How I turn an inbox into a list of follow-ups.</p>
-                    </div>
-                    <div class="mini-flow" aria-hidden="true"><span>Email</span><span>Categorize</span><span>Summarize</span></div>
+                    <p class="tile-note">Polytechnic University of the Philippines</p>
                 </a>
 
                 <a class="tile tile-credential" href="#background">
@@ -131,41 +125,20 @@
 
         <section class="page" id="work" data-view aria-labelledby="work-title">
             <header class="page-heading">
-                <h2 id="work-title">Selected projects</h2>
+                <h2 id="work-title">Featured project</h2>
             </header>
-            <div class="project-carousel" aria-roledescription="carousel" aria-label="Selected projects">
-                <div class="project-track" tabindex="0" aria-label="Project cards">
-                    <article class="project-card" id="clinic">
-                        <div class="project-cover cover-clinic" aria-hidden="true">
-                            <div class="project-illustration">
-                                <svg class="icon"><use href="#i-calendar"></use></svg>
-                                <svg class="icon"><use href="#i-inbox"></use></svg>
-                            </div>
-                        </div>
-                        <div class="project-copy">
-                            <p class="project-category">Web development · Freelance</p>
-                            <h3>Baradilink Dental Clinic Website &amp; AI Chatbot</h3>
-                            <p>I built a clinic website with appointment scheduling and real-time chat. I added an AI chatbot that suggests common questions and hands off conversations to staff when needed.</p>
-                        </div>
-                    </article>
-
-                    <article class="project-card" id="automation">
-                        <div class="project-cover cover-inbox" aria-hidden="true">
-                            <div class="mini-flow"><span>Email</span><span>Categorize</span><span>Summarize</span></div>
-                        </div>
-                        <div class="project-copy">
-                            <p class="project-category">Workflow automation · n8n</p>
-                            <h3>Client Inbox to Action</h3>
-                            <p>I built an AI-assisted n8n workflow that categorizes incoming emails and sends a summary for follow-up, cutting down the time spent reviewing messages manually.</p>
-                        </div>
-                    </article>
+            <article class="project-card" id="clinic">
+                <div class="project-copy">
+                    <p class="project-category">Web development · Freelance</p>
+                    <h3>Baradilink Dental Clinic Website &amp; AI Chatbot</h3>
+                    <p>I built a clinic website with appointment scheduling and real-time chat. I added an AI chatbot that suggests common questions and hands off conversations to staff when needed.</p>
                 </div>
-                <div class="slider-controls" hidden>
-                    <button class="slider-prev" type="button">Previous</button>
-                    <p class="slider-status" aria-live="polite"></p>
-                    <button class="slider-next" type="button">Next</button>
-                </div>
-            </div>
+                <ul class="project-features project-detail-features" aria-label="Project features">
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Appointment scheduling</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Real-time chat</li>
+                    <li><svg class="icon" aria-hidden="true"><use href="#i-flow"></use></svg>AI chatbot with staff handoff</li>
+                </ul>
+            </article>
         </section>
 
         <section class="page" id="skills" data-view aria-labelledby="skills-title">
@@ -174,7 +147,7 @@
                 <article class="detail-card"><h3>Web development</h3><p>Build websites and manage content with Drupal and WordPress.</p></article>
                 <article class="detail-card"><h3>Workflow automation</h3><p>Build n8n workflows and connect tools through APIs and AI integrations.</p></article>
                 <article class="detail-card"><h3>Software QA</h3><p>Run manual checks and user acceptance tests, document defects, and retest fixes.</p></article>
-                <article class="detail-card"><h3>Technical SEO</h3><p>Manage DNS records in cPanel and check indexing in Google Search Console.</p></article>
+                <article class="detail-card"><h3>Technical SEO</h3><p>Manage domain DNS records in cPanel and improve page titles and descriptions for search.</p></article>
             </div>
         </section>
 
