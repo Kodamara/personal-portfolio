@@ -51,7 +51,7 @@
 [hidden] { display: none !important; }
 html { min-width: 0; }
 body { margin: 0; background: var(--canvas); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
-h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3, p, ul, figure { margin: 0; }
 ul { padding: 0; }
 a { color: inherit; text-decoration: none; }
 button { color: inherit; font: inherit; }
@@ -108,6 +108,9 @@ button { color: inherit; font: inherit; }
 .tile-icon { display: grid; width: 2.04rem; height: 2.04rem; flex: none; place-items: center; border-radius: 0.61rem; background: var(--badge); color: var(--on-badge); }
 .tile-icon .icon { width: 1.04rem; height: 1.04rem; stroke-width: 1.85; }
 .tile-projects, .tile-experience { display: grid; grid-column: span 2; grid-template-columns: 0.9fr 1fr; gap: clamp(0.48rem, 1.6vw, 1.2rem); }
+.tile-preview { align-self: start; min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 0.68rem; background: var(--raised); }
+.tile-preview img, .project-media img { display: block; width: 100%; height: auto; aspect-ratio: 2.65; object-fit: cover; object-position: top; }
+.tile-preview figcaption { border-top: 1px solid var(--line); padding: 0.42rem 0.55rem; color: var(--muted); font-size: 0.79rem; font-weight: 670; }
 .project-features { display: grid; align-content: start; gap: 0.46rem; list-style: none; }
 .project-features li { display: flex; align-items: center; gap: 0.45rem; border: 1px solid var(--line); border-radius: 0.55rem; padding: 0.43rem 0.52rem; background: var(--raised); font-size: 0.86rem; font-weight: 680; }
 .project-features .icon { width: 1rem; height: 1rem; color: var(--accent-ink); }
@@ -127,6 +130,10 @@ button { color: inherit; font: inherit; }
 .detail-card h3, .project-copy h3 { font-size: clamp(1.18rem, 2.2vw, 1.7rem); line-height: 1.22; letter-spacing: -0.039em; }
 .detail-card p, .project-copy h3 + p { margin-top: 0.55rem; color: var(--muted); }
 .project-card { max-width: 58rem; }
+.project-media { margin: 0 clamp(1rem, 3vw, 1.75rem) clamp(1rem, 3vw, 1.75rem); }
+.project-media a { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 0.74rem; background: var(--raised); }
+.project-media a:hover { border-color: var(--contour); }
+.project-media figcaption { margin-top: 0.47rem; color: var(--muted); font-size: 0.86rem; }
 .project-detail-features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); border-top: 1px solid var(--line); padding: clamp(1rem, 3vw, 1.75rem); background: var(--panel-start); }
 .project-detail-features li { min-height: 2.7rem; }
 .project-category { margin-bottom: 0.45rem; color: var(--accent-ink); font-size: 0.85rem; font-weight: 740; }
