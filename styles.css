@@ -130,6 +130,8 @@ button { color: inherit; font: inherit; }
 .detail-card h3, .project-copy h3 { font-size: clamp(1.18rem, 2.2vw, 1.7rem); line-height: 1.22; letter-spacing: -0.039em; }
 .detail-card p, .project-copy h3 + p { margin-top: 0.55rem; color: var(--muted); }
 .project-card { max-width: 58rem; }
+.project-card + .project-card { margin-top: 1.15rem; }
+.project-media-workflow img { aspect-ratio: auto; }
 .project-media { margin: 0 clamp(1rem, 3vw, 1.75rem) clamp(1rem, 3vw, 1.75rem); }
 .project-media a { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 0.74rem; background: var(--raised); }
 .project-media a:hover { border-color: var(--contour); }

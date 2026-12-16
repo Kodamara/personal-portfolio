@@ -59,7 +59,7 @@
                     <h1 id="home-title">Web development<br class="hero-break"> &amp; automation.</h1>
                     <p>I build websites and automate workflows, with hands-on experience in software QA and technical support.</p>
                 </div>
-                <a class="button-link" href="#work">View project</a>
+                <a class="button-link" href="#work">View projects</a>
             </header>
 
             <section class="tools-bar" aria-labelledby="tools-heading">
@@ -126,7 +126,7 @@
 
         <section class="page" id="work" data-view aria-labelledby="work-title">
             <header class="page-heading">
-                <h2 id="work-title">Featured project</h2>
+                <h2 id="work-title">Projects</h2>
             </header>
             <article class="project-card" id="clinic">
                 <div class="project-copy">
@@ -145,6 +145,30 @@
                     <li><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Real-time chat</li>
                     <li><svg class="icon" aria-hidden="true"><use href="#i-flow"></use></svg>AI chatbot with staff handoff</li>
                 </ul>
+            </article>
+            <article class="project-card" id="jobicy-automation">
+                <div class="project-copy">
+                    <p class="project-category">Workflow automation · n8n</p>
+                    <h3>Automated Job Scraping &amp; Categorization</h3>
+                    <p>I built an n8n workflow that fetches remote jobs from Jobicy, scores them against editable keywords, and updates a Google Sheets tracker using each listing’s unique ID.</p>
+                </div>
+                <figure class="project-media project-media-workflow">
+                    <a href="jobicy-automation-workflow.png" aria-label="Open the full-size job tracker workflow screenshot">
+                        <img src="jobicy-automation-workflow.png" width="1710" height="730" loading="lazy" alt="n8n canvas showing the Jobicy fetch, keyword-based categorization, and Google Sheets update">
+                    </a>
+                </figure>
+            </article>
+            <article class="project-card" id="fictional-store-support">
+                <div class="project-copy">
+                    <p class="project-category">Support automation · n8n</p>
+                    <h3>Fictional Store Support Chat</h3>
+                    <p>I built a support chat that answers policy and order questions for a fictional store. It records cases that need human review in an n8n Data Table and confirms the handoff after the record is saved.</p>
+                </div>
+                <figure class="project-media project-media-workflow">
+                    <a href="fictional-store-support-workflow.png" aria-label="Open the full-size store support chat workflow screenshot">
+                        <img src="fictional-store-support-workflow.png" width="1661" height="707" loading="lazy" alt="n8n canvas showing the support chat, reply selection, and escalation to a human reviewer">
+                    </a>
+                </figure>
             </article>
         </section>
 
